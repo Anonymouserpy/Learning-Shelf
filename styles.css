@@ -1,0 +1,441 @@
+body {
+  background: 
+    url("image/header-library-2023.jpg");
+  background-repeat: no-repeat;
+  background-size: cover; 
+  background-attachment: fixed;
+}
+
+/* end of the body */
+
+/*------------------------------------------------------------------------------------*/
+
+/* header style */
+header{
+  margin: auto;
+  text-align: center;
+  max-width: 1000px; 
+  border: 1px solid rgba(0, 0, 0, 0.3);;    
+  border-radius: 8px;
+  background-color: #b39e9e77;
+}
+
+header h1 {
+  font-size: 110px;
+  text-align: center;
+  margin: 10px;
+  color: rgb(0, 0, 0);
+}
+
+header p {
+  font-size: 20px;
+  line-height: 1.6;      
+  color: #000000;
+  padding: 5px;
+  border: 2px solid;
+  width: 800px;
+  margin: 20px auto;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  text-align: justify;
+}
+
+
+/*------------------------------------------------------------------------------------*/
+
+/* nav bar */
+
+.navbar {
+  margin-right: 60px;
+}
+
+.navbar nav {
+  text-align: end;
+  gap: 60px;
+  padding: 20px;
+}
+
+.navbar nav a {
+  font-size: 20px;
+  text-decoration: none;
+}
+
+
+/*------------------------------------------------------------------------------------*/
+
+/* for arrow */
+.arrow p{
+  text-align: center;
+  font-size: 70px;
+  padding: 11px;
+  margin: 10px;
+}
+
+.arrow a {
+  text-decoration: none;
+  color: black;
+}
+
+.arrow a:hover {
+  color: blue;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* end of the arrow */
+
+/*------------------------------------------------------------------------------------*/
+
+/* for main */
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+main {
+  width: 100%;
+}
+
+/*------------------------------------------------------------------------------------*/
+
+/* for divition class name content */
+
+.content {
+  background-color: #6e66427e;
+  min-height: 100vh;
+  padding: 2px;
+}
+
+
+/* style for the header1 */
+
+.content h1{
+  padding: 20px;  
+  margin: 20px auto;
+  text-align: center;
+  border: 2px solid;
+  border-radius: 8px;
+  width: 500px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* second divition */
+
+.content2 {
+  background-color: #51636080;
+  padding: 2px;
+  min-height: 100vh;    
+}
+
+
+/*------------------------------------------------------------------------------------*/
+
+/* for the division books */
+
+.books {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.books article {
+  text-align: center;
+}
+
+.books h2 {
+  border: 1px solid;
+  text-align: center;
+  width: 400px ;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+.books img {
+  transition: transform 0.3s ease, filter 0.3s ease;
+  border-radius: 10px;
+}
+
+.books img:hover {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+
+
+/* end for the division name books*/
+
+/*------------------------------------------------------------------------------------*/
+
+/* inside of this is the container of the image and the image itseld*/
+
+.section-1 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ---end------ */
+
+/*------------------------------------------------------------------------------------*/
+
+/* this is where the main image is located or its container*/
+
+figure {
+  text-align: center;
+  width: 200px;
+  border: 1px solid rgba(32, 32, 32, 0.3);
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+}
+
+figure img {  
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+figcaption {
+  padding: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;  
+}
+
+figure img:hover {
+  color: #DFF6F0;
+}
+/* ---end--- */
+
+/*------------------------------------------------------------------------------------*/
+
+/* footer styles */
+
+footer {
+  background-color: #222;
+  color: #f1f1f1;
+  padding: 30px;
+}
+
+.footer-container {
+  display: flex;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+}
+
+.footer-container h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-container ul li {
+  margin-bottom: 8px;
+}
+
+.footer-container a {
+  color: #f1f1f1;
+  text-decoration: none;
+}
+
+.footer-container a:hover {
+  color: #ffd700;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  
+}
+
+/* ---end---  */
+
+
+/*-------------------------------the end of the index.html-------------------------------------------*/
+
+/* ---------------------------------about.html style------------------------------------ */
+
+
+/* header for about page*/
+.body header {
+  border: 1px solid;
+  border-radius: 8px;
+  background-color: #b39e9e77;
+}
+
+.body header h1 {
+  font-size: 60px;
+}
+
+.body header p {
+  width: 450px;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+
+/* for nav bar */
+
+#nav {
+  border: 1px solid;
+  padding: 2px;
+  width: 700px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+  background-color: #fafafad0;
+  border-radius: 7px;
+}
+
+#nav a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+
+/* for about us */
+
+#about {
+  border: 1px solid;
+  width: 800px;
+  text-align: center;
+  margin: 20px auto;
+  border-radius: 8px;
+  background-color: #ffffff9c;
+}
+
+#about h2 {
+  padding: 4px;
+  margin: 20px auto;
+  font-size: 40px;
+}
+
+#about p{
+  margin: auto;
+  padding: 20px;
+  font-size: 20px;
+  width: 700px;
+  line-height: 1.2;
+  text-align: justify;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+
+/* for mission and vision */
+
+#purpose {
+  width: 90%;
+  border: 2px solid;
+  padding: 20px;
+  margin: auto;
+  border-radius: 8px;
+  background-color: #ffffff91;
+}
+
+.head {
+  text-align: center;
+  font-size: 40px;
+}
+
+.mv-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+#mission, #vision {
+  border: 1px solid;
+  width: 50%;
+  padding: 15px;
+  text-align: center;
+  background-color: #f5f2e7;
+  border-radius: 8px;
+}
+
+#mission p, #vision p {
+  margin: auto;
+  font-size: 20px;
+  text-align: justify;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+
+/* for books and resources */
+
+#books {
+  border: 1px solid;
+  text-align: center;
+  width: 700px;
+  margin: 20px auto;
+  background-color: rgba(225, 239, 240, 0.774);
+  border-radius: 8px;
+}
+
+#books h2 {
+  font-size: 40px;
+}
+
+#books p {
+  margin: auto;
+  width: 600px;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: justify;
+  padding: 3px;
+}
+
+/* --------------------------------------------------------------------------------------------- */
+
+/* for service */
+#services {
+  border: 1px solid;
+  border-radius: 8px;
+  width: 800px;
+  margin: 20px auto;
+  text-align: center;
+  background-color: #ffffffb9;
+}
+
+#services h2 {
+  font-size: 40px;
+}
+
+#services p {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 20px;
+  text-align: justify;
+}
+
+#services ul li {
+  text-align: justify;
+  font-size: 15px;
+  padding: 2px;
+}
+
+
+/* --------------------------------------------------------------------------------------------- */
+
